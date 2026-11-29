@@ -1,0 +1,26 @@
+name: Feature request
+description: Suggest something ggCON-DS could do
+labels: ["feature-request"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like ggCON-DS to do?
+      description: Describe the feature or improvement.
+      placeholder: Describe your idea...
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: What would it make easier for you or your players?
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else?
+      description: Examples, screenshots or other context.
+    validations:
+      required: false

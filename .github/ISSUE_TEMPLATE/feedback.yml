@@ -1,0 +1,11 @@
+name: Feedback
+description: Tell us what you think of ggCON-DS
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+      description: What works well, what is confusing, what you would change.
+    validations:
+      required: true

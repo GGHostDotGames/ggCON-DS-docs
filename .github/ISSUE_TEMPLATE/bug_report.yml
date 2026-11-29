@@ -1,0 +1,48 @@
+name: Bug report
+description: Something in ggCON-DS does not work as it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. This tracker is public: please do not include passwords, tokens, webhook URLs or other private details.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear description of the problem.
+      placeholder: Describe what went wrong...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we see it happen?
+      placeholder: |
+        1. Open the '...' page
+        2. Click '...'
+        3. See the problem
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: false
+  - type: input
+    id: when
+    attributes:
+      label: When did it happen?
+      description: Date and time, with your time zone, so we can match it to our records.
+      placeholder: "2026-12-01 20:15 UTC"
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Screenshots or other details that help. Check them for private information first.
+    validations:
+      required: false
