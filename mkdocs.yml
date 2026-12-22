@@ -1,0 +1,38 @@
+site_name: ggCON-DS
+site_description: Web administration panel and in-game menu for Deadside servers hosted by GG Host
+site_url: https://ggcon-ds.gghost.games/docs/
+repo_url: https://github.com/GGHostDotGames/ggCON-DS-docs
+repo_name: GGHostDotGames/ggCON-DS-docs
+
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: black
+    accent: orange
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+
+extra:
+  generator: false
+
+copyright: Made by <a href="https://www.gghost.games" target="_blank">GG Host</a>
+
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Web panel: web-panel.md
+  - In-game money: economy.md
+  - In-game menu (F8): in-game-menu.md
+  - RCON tools: rcon.md
+  - Help and known limits: help.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
