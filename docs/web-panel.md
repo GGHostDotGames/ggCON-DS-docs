@@ -21,6 +21,8 @@ Select a player to see their details and the actions your server offers for them
 Your players' positions on the map. On Mirny you see a picture of the map with the same cell names as in the game. Other
 maps show positions on a plain grid.
 
+![The Mirny map with cell names, and a green dot for each player](img/map.png)
+
 ## Kill feed
 
 Recent player kills, newest first, with both players, the weapon and the distance. The killer's name and weapon can take
@@ -40,6 +42,8 @@ The game's own settings, read from the running server. Every change asks you to 
 
 Keeps one message in your Discord channel up to date with whether the server is online, how many are playing and the
 wipe time.
+
+![Preview of the Discord message: server name, online, 12 of 50 players, last wipe and last check](img/discord-card.png)
 
 1. In Discord, open the channel's settings, then **Integrations**, then **Webhooks**, and create a webhook.
 2. Copy its URL, and paste it into the **Discord** page.

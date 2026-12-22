@@ -30,6 +30,10 @@ Choose what the in-game shop sells. Changes apply without a restart, and players
 - **Per-player limit:** limit how many each player can buy per hour, day or week.
 - **Daily deals:** add items to the deal pool with a discount. The server picks some each time it starts.
 
+This is how the resale warning looks. The price of 40 is below the 400 a trader pays:
+
+![A box of 5.45x39 ammo marked "Below trader price", with its price, shop stock and per-player limit](img/store-resale-warning.png)
+
 Items from other Workshop mods on your server can be sold too.
 
 **After a game update**, an item whose number now belongs to a different item is taken off sale and marked, so nobody buys
