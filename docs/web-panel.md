@@ -7,9 +7,13 @@ Admins can change settings. Viewers see the same pages, read only.
 Whether the server is up, its game version, map, uptime and number of players, and your server's entry in the public
 PC server list.
 
+![The Dashboard: server up, game version, map, uptime, 12 of 50 players, and the server's entry in the public list](img/dashboard.png)
+
 ## Players
 
-Everyone who is connected, with their Steam ID, squad and position. You can filter by name or Steam ID.
+Everyone who is connected, with their Steam ID, squad and map square. You can filter by name or Steam ID.
+
+![The player list, with each player's name, Steam ID, squad and map square](img/players.png)
 
 The **Squads** list shows each squad's members, its leader, and who is offline or dead. If the server cannot read a
 player's squad, the panel says **Not known**. It never guesses "No squad".
