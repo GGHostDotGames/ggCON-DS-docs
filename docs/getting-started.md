@@ -9,21 +9,34 @@
     Features may change, and some things may not work yet. Please read [Known limits](help.md#known-limits-in-the-beta)
     before you install it, and [tell us](help.md#feedback) what you find.
 
-## 1. Install it
+## 1. Install ggCON-DS
 
 1. Open your server in GG Nexus and go to the **Settings** tab.
 2. Under **Add-ons**, find **ggCON-DS**, read the beta notice and select **Install**. GG Nexus asks you to type your
    server's name to confirm.
-3. Go to the **Mods** tab and add Workshop item **3846482738**. This is the in-game menu. Without it, only the web panel
-   works.
-4. Restart your server when it suits your players. ggCON-DS starts with the next start of the server.
+
+This gives you the web panel. The in-game menu is a separate mod, which you add in the next step.
+
+## 2. Add the ggCON-DS mod to your server
+
+The mod is the menu your players open with **F8**. Without it, only the web panel works.
+
+1. In GG Nexus, go to your server's **Mods** tab and open **Find mods on the Workshop**.
+2. In **Add by Workshop id or link, mod or collection**, enter **3846482738** and select **Look up**.
+3. Check that it shows **ggCON-DS**, then select **Add to my list**.
+
+You can also see the mod on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3846482738).
+
+Players download the mod from the Steam Workshop when they join. They do not have to install anything by hand. If a
+player cannot join after an update of the mod, they should restart Steam and try again.
+
+## 3. Restart your server
+
+Restart your server when it suits your players. ggCON-DS and the mod both start with the next start of the server.
 
 The first install can take a few minutes before **Open ggCON-DS** works.
 
-Players download the ggCON-DS mod from the Steam Workshop when they join. They do not have to install anything
-by hand. If a player cannot join after an update of the mod, they should restart Steam and try again.
-
-## 2. Open the panel
+## 4. Open the panel
 
 1. Open your server in GG Nexus.
 2. Select **Open ggCON-DS**. The panel opens in a new tab.
@@ -31,7 +44,7 @@ by hand. If a player cannot join after an update of the mod, they should restart
 
 The Dashboard should say **Up** and show your game version and map.
 
-## 3. Give your admins access
+## 5. Give your admins access
 
 People you have added to the server in GG Nexus can open the panel too. What they can do depends on their GG Nexus role:
 
@@ -43,7 +56,7 @@ People you have added to the server in GG Nexus can open the panel too. What the
 
 Remove someone's access in GG Nexus and they lose it here as well.
 
-## 4. Set up the store
+## 6. Set up the store
 
 The store is the best place to start, because it takes money out of the economy instead of adding it.
 
