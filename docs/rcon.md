@@ -4,7 +4,7 @@ If your server's page in GG Nexus shows **ggCON-DS RCON**, you can connect a sta
 switch it on.
 
 1. On your server's **Overview** in GG Nexus, find **ggCON-DS RCON** and select **Switch RCON on**.
-2. Copy the **RCON address** and the **RCON password** into your tool.
+2. Copy the **RCON address** and the **RCON password** into your tool. It can take a few minutes before the server accepts it.
 
 RCON is read only for now. Commands that change something are refused.
 

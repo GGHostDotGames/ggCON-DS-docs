@@ -2,7 +2,7 @@
 
 ggCON-DS is GG Host's web administration panel for Deadside dedicated servers hosted by GG Host.
 
-It is in testing and not yet available to customers. This repository will hold its public documentation once it is.
+It is in beta. Read the [guide](https://gghostdotgames.github.io/ggCON-DS-docs/) to set it up.
 
 ## Feedback, bugs and feature requests
 

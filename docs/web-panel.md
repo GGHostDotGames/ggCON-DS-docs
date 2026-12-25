@@ -4,8 +4,8 @@ Admins can change settings. Viewers see the same pages, read only.
 
 ## Dashboard
 
-Whether the server is up, its game version, map, uptime and number of players, and your server's entry in the public
-PC server list.
+Whether the server is up, its game version, map, uptime and number of players. If GG Host has switched it on for your
+server, you also see its entry in the public PC server list.
 
 ![The Dashboard: server up, game version, map, uptime, 12 of 50 players, and the server's entry in the public list](img/dashboard.png)
 
@@ -34,18 +34,10 @@ a minute or two to appear, because they come from the game's own log.
 
 **Show on map** is available for kills the server saw happen. A kill on a squadmate is marked **Squadmate**.
 
-## Server settings
-
-The game's own settings, read from the running server. Every change asks you to confirm.
-
-!!! warning "Use this page with care"
-    A confirmed change means the server now holds the new value. It does not prove that the change works in play or that it
-    survives a restart. For settings you rely on, use your server's configuration in GG Nexus.
-
 ## Discord
 
-Keeps one message in your Discord channel up to date with whether the server is online, how many are playing and the
-wipe time.
+Keeps one message in your Discord channel up to date with whether the server is online and how many are playing. It can also
+show the wipe time, if your server's entry in the public PC server list is switched on.
 
 ![Preview of the Discord message: server name, online, 12 of 50 players, last wipe and last check](img/discord-card.png)
 
@@ -61,7 +53,8 @@ you save.
 
 ## Activity log
 
-Every change made through the panel, newest first, with who made it. It also lists shop purchases.
+Changes made through the panel, newest first, with who made them. It also lists shop purchases. The log is not a permanent
+record: purchases and most other entries are gone after the game server restarts.
 
 ## Diagnostics
 

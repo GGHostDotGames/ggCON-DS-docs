@@ -20,15 +20,18 @@ Five pages in the panel move in-game money. All of it is money inside the game. 
 
 ## Store
 
-Choose what the in-game shop sells. Changes apply without a restart, and players see them the next time they open the shop.
+Choose what the in-game shop sells, up to 30 items at a time. Changes apply without a restart, and players see them the next
+time they open the shop.
 
-- **Price:** each item shows what the game's traders charge. If no trader sells it you get an estimate, marked as one.
+- **Price:** each item shows what the game's traders charge. If traders only buy it, you get an
+  estimate, marked as one. For other items you set the price yourself.
 - **Resale warning:** if your price is lower than what a trader pays for the item, players could buy it from you and sell it
   for a profit. The panel marks the item and asks you before it saves.
 - **Quantity per purchase:** sell a full stack in one purchase, such as a box of ammo. The price is for the whole stack.
 - **Shop stock:** limit how many the shop holds and how often it refills.
 - **Per-player limit:** limit how many each player can buy per hour, day or week.
-- **Daily deals:** add items to the deal pool with a discount. The server picks some each time it starts.
+- **Daily deals:** add items to the deal pool with a discount, and set **Deals per server start** above 0. The server picks
+  that many each time it starts.
 
 This is how the resale warning looks. The price of 40 is below the 400 a trader pays:
 
@@ -60,10 +63,11 @@ their payouts:
 - Spend in the shop
 - Player kills
 
-The board changes at 00:00 UTC.
+Set **Jobs on the board each day** above 0, or the board stays empty. The board changes at 00:00 UTC. The two map cell jobs
+only work on Mirny.
 
-The **player kills** job has its own daily and weekly limits for all players together, and a wait before another kill on the
-same player counts. A kill on a squadmate does not count, and that still holds for 15 minutes after two players leave each
+The **player kills** job has its own daily and weekly limits for all players together. Both must be at least one payout, or
+the job stays off the board. There is also a wait before another kill on the same player counts. A kill on a squadmate does not count, and that still holds for 15 minutes after two players leave each
 other's squad.
 
 !!! note
@@ -77,12 +81,12 @@ Players hunt a target for a pot of money.
 
 1. A player volunteers as a target and puts up a stake, an admin marks a player, or the server picks someone at random if
    you allow it.
-2. Hunters pay a join fee and stake money into the pot.
+2. Hunters pay a join fee and stake money on killing the target. The fee and a share of each stake go into the pot.
 3. A hunter who kills the target wins. A target who is still alive when the time runs out wins. Winning can pay out other
    players' stakes as well as the pot, and a player who staked more can win more.
 
 You control the fees, the stakes, how long a bounty lasts, how many players must be online, and whether hunters get
-location hints. Cancelling a bounty returns everything that was paid into it.
+location hints. Cancelling a bounty returns everything that was paid into it. The same happens if too few hunters join.
 
 ## Hold the Zone
 
